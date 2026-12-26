@@ -1,5 +1,5 @@
 # 🧭 Job Posting Skill Extractor 
-**Live app:** `<paste your Streamlit Community Cloud link here>`
+**Live app:** `<https://job-posting-skill-extractor-44110157-ug7x75gyfade2amauasnxm.streamlit.app/>`
 
 ## 1. Problem and dataset source
 Students don't know which skills to prioritise for a target role. This app takes job postings,
