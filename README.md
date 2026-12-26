@@ -1,5 +1,4 @@
-# 🧭 Job Posting Skill Extractor (T.I.M.E. Generative AI · AI-11)
-
+# 🧭 Job Posting Skill Extractor 
 **Live app:** `<paste your Streamlit Community Cloud link here>`
 
 ## 1. Problem and dataset source
